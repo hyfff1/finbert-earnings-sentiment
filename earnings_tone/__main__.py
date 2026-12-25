@@ -29,7 +29,7 @@ def main() -> None:
         from .pipeline import compare_with_study, run
         events = run(args.tickers, args.since, args.out)
         columns = ["ticker", "released_et", "n_sentences", "tone", "tone_change", "ret_gap", "ret_open_close", "ret_after20"]
-        print(events[columns].round(4).tail(40).to_string(index=False))
+        print(events[columns].tail(40).to_string(index=False, float_format="%.4f"))
         print(compare_with_study(events))
 
 
