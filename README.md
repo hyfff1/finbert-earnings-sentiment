@@ -120,11 +120,15 @@ Windows PowerShell: `$env:SEC_USER_AGENT="..."` instead of `export`.
   original run of December 2026. The holdout used hourly bars, which Yahoo keeps for only about two years. For the
   holdout and for Hong Kong, only the event tables are included, not the download code.
 
-## Sources
+## Sources and license
 
 Filings and EPS: [SEC EDGAR](https://www.sec.gov/os/accessing-edgar-data). Model:
 [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) (Araci, 2019). Prices: Yahoo Finance through `yfinance`, which each
 user downloads under Yahoo's terms. Hong Kong announcements: HKEXnews. This is research, not investment advice.
+
+Code written with the help of an AI assistant.
+
+[MIT license](LICENSE) for the code. Filings, prices and the FinBERT model keep their owners' terms.
 
 ---
 
@@ -150,3 +154,5 @@ python -m earnings_tone reproduce
 
 局限：时间用的是 SEC 收到文件的时间，新闻稿往往更早发出；公司都是现在还在上市的；盘后价差是假设值；
 分钟数据的来源没有写明授权，所以只放汇总结果。
+
+程序有 AI 助手帮忙写。程序用 MIT 授权。
