@@ -1,0 +1,13 @@
+model,target,variable,coef_bp,t,months
+tone,ret_after20,tone,-21.0142,-0.5155,71
+tone,ret_after20,eps_surprise,76.3007,1.5905,71
+tone,ret_after20,ret_reaction,68.2206,1.7547,71
+tone,ret_after60,tone,-6.2641,-0.0918,69
+tone,ret_after60,eps_surprise,124.7855,2.5371,69
+tone,ret_after60,ret_reaction,46.6868,0.7678,69
+tone_change,ret_after20,tone_change,-33.937,-1.1649,67
+tone_change,ret_after20,eps_surprise,60.7525,1.2197,67
+tone_change,ret_after20,ret_reaction,71.3466,1.7545,67
+tone_change,ret_after60,tone_change,-3.5216,-0.0668,65
+tone_change,ret_after60,eps_surprise,117.8436,2.1225,65
+tone_change,ret_after60,ret_reaction,38.3632,0.5999,65

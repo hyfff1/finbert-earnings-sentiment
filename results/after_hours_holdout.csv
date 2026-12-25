@@ -1,0 +1,9 @@
+sample,signal,target,trades,days,gross_bp_per_day,t,ci_low_bp,ci_high_bp,net_bp_per_day
+2025-01 to 2026-03 (seen),tone,ret_entry_to_open,1575,221,20.6438,1.183,-13.56,54.8476,7.9038
+2025-01 to 2026-03 (seen),tone,ret_entry_to_close,1575,221,39.3877,1.6968,-6.1099,84.8853,26.6477
+2025-01 to 2026-03 (seen),tone_change,ret_entry_to_open,1600,224,-3.6661,-0.2082,-38.1711,30.8389,-16.4061
+2025-01 to 2026-03 (seen),tone_change,ret_entry_to_close,1600,224,14.2909,0.5491,-36.7178,65.2997,1.5509
+2026-04 to 2026-12 (holdout),tone,ret_entry_to_open,924,129,-42.3217,-1.5979,-94.2326,9.5891,-55.0617
+2026-04 to 2026-12 (holdout),tone,ret_entry_to_close,924,129,1.5957,0.0423,-72.2685,75.4599,-11.1443
+2026-04 to 2026-12 (holdout),tone_change,ret_entry_to_open,947,130,-32.3697,-1.336,-79.8581,15.1187,-45.1097
+2026-04 to 2026-12 (holdout),tone_change,ret_entry_to_close,947,130,-20.4178,-0.56,-91.8772,51.0416,-33.1578

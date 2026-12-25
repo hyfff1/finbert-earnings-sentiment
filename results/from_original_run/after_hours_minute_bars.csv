@@ -1,0 +1,7 @@
+signal,window,months,mean_ic,t_ic,trades,gross_bp_per_trade,net_bp_per_trade,t_net
+tone,previous close to entry,80,0.0923,7.9347,7485,47.8795,,
+tone,entry to open,80,-0.0111,-0.9817,7485,4.3029,-8.4371,-2.1629
+tone,entry to close,80,0.0069,0.5902,7485,11.6214,-1.1186,-0.1895
+tone_change,previous close to entry,74,0.1311,10.0937,7036,73.3056,,
+tone_change,entry to open,74,0.0146,1.1862,7036,5.4707,-7.2693,-1.8788
+tone_change,entry to close,74,0.008,0.6613,7036,6.9786,-5.7614,-0.9712

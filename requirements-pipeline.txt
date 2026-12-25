@@ -1,0 +1,6 @@
+# Only for `python -m earnings_tone run`, which downloads filings and scores them with FinBERT
+-r requirements.txt
+requests>=2.31
+torch>=2.2
+transformers>=4.40
+yfinance>=0.2.50

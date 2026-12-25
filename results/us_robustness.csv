@@ -1,0 +1,31 @@
+sample,signal,window,months,mean_ic,t
+all releases,tone,ret_gap,91,0.0588,5.5638
+all releases,tone,ret_after20,92,-0.0077,-0.61
+all releases,tone_change,ret_gap,87,0.1037,10.2651
+all releases,tone_change,ret_after20,88,-0.0053,-0.4602
+all releases,eps_surprise,ret_gap,75,0.0963,8.0848
+all releases,eps_surprise,ret_after20,75,0.0277,1.9064
+one release per firm and day,tone,ret_gap,91,0.0576,5.4248
+one release per firm and day,tone,ret_after20,91,-0.0066,-0.5223
+one release per firm and day,tone_change,ret_gap,87,0.1027,9.9064
+one release per firm and day,tone_change,ret_after20,87,-0.0023,-0.206
+one release per firm and day,eps_surprise,ret_gap,75,0.0971,7.9542
+one release per firm and day,eps_surprise,ret_after20,75,0.0257,1.7203
+quarter ended at least 14 days before,tone,ret_gap,75,0.0827,8.9241
+quarter ended at least 14 days before,tone,ret_after20,75,0.0093,0.7074
+quarter ended at least 14 days before,tone_change,ret_gap,70,0.1291,13.2045
+quarter ended at least 14 days before,tone_change,ret_after20,71,-0.0156,-1.2586
+quarter ended at least 14 days before,eps_surprise,ret_gap,75,0.095,7.4234
+quarter ended at least 14 days before,eps_surprise,ret_after20,75,0.027,1.8103
+2018 to 2021,tone,ret_gap,39,0.055,3.4515
+2018 to 2021,tone,ret_after20,40,-0.0034,-0.1662
+2018 to 2021,tone_change,ret_gap,35,0.119,8.5538
+2018 to 2021,tone_change,ret_after20,36,-0.022,-1.3908
+2018 to 2021,eps_surprise,ret_gap,35,0.1071,6.5997
+2018 to 2021,eps_surprise,ret_after20,35,0.0281,1.1755
+2022 to 2026,tone,ret_gap,52,0.0617,4.3307
+2022 to 2026,tone,ret_after20,52,-0.0111,-0.6807
+2022 to 2026,tone_change,ret_gap,52,0.0933,6.6723
+2022 to 2026,tone_change,ret_after20,52,0.0063,0.4001
+2022 to 2026,eps_surprise,ret_gap,40,0.087,5.0239
+2022 to 2026,eps_surprise,ret_after20,40,0.0274,1.5402

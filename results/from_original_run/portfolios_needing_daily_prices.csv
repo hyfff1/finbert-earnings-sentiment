@@ -1,0 +1,6 @@
+portfolio,signal,sharpe_after_costs
+"US, 20-day long-short",tone,-0.49
+"US, 20-day long-short",tone_change,-0.41
+"US, 20-day long-short",eps_surprise,0.15
+"Hong Kong, short after profit warning, 3% borrowing cost",title only,0.35
+"Hong Kong, short after profit warning, 6% borrowing cost",title only,0.26

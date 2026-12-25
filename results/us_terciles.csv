@@ -1,0 +1,7 @@
+signal,third,ret_gap,ret_open_close,ret_after20
+tone,bottom,-37.9638,-3.1241,8.337
+tone,middle,-7.0035,8.7613,5.9594
+tone,top,40.4266,14.8235,-12.8703
+tone_change,bottom,-68.6028,2.3653,7.105
+tone_change,middle,6.1783,9.2972,-16.6617
+tone_change,top,55.9849,10.9043,3.882
